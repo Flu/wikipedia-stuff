@@ -1,0 +1,40 @@
+{{Infocaseta Gamă muzicală
+|nume=Si minor<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key b \minor s16 \clef F \key b \minor s^"" }</score>
+|tip=Gamă minoră
+|note=Si, Do♯, Re, Mi, Fa♯, Sol, La
+|diezi=2
+|gamă_relativă=[[Re major]]
+|gamă_paralelă=[[Si major]]
+|gamă_dominantă=[[Fa diez minor]]
+|gamă_subdominantă=[[Mi minor]]
+}}
+
+'''Si minor''' este o gamă minoră bazată pe Si, compusă din Si, Do♯, Re, Mi, Fa♯, Sol și La.<ref name=":0">{{Cite web |title=B Minor Scale |url=https://pulse.berklee.edu/scales/b-minor-scale.html |access-date=2025-06-01 |website=Berklee Pulse}}</ref> Armura sa are doi diezi. Gama sa minoră relativă este [[Re major]] și gama sa majoră paralelă este [[Si major]].
+
+Gama naturală Si minor este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative b { \key b \minor \omit Score.TimeSignature
+  b^"Gama naturală Si minor" cis d e fis g a b a g fis e d cis b2 \clef F \key b \minor }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+[[Christian Friedrich Daniel Schubart]] (1739-1791) considera Si minor ca o tonalitate care exprimă o acceptare liniștită a destinului și o plângere foarte blândă, lucru pe care comentatorii îl consideră a fi în concordanță cu utilizarea acestei tonalități de către [[Bach]] în lucrarea sa ''St John Passion''.{{sfn|Tusa|1993|loc=pp. 2–3, n. 5}} Compozitorul-teoretician Francesco Galeazzi (1758-1819){{sfn|Galeazzi|1817|p={{page needed|date=February 2021}}}} era de opinie că si minor nu era potrivit pentru muzica de bun gust. Beethoven a etichetat o idee melodică în si minor într-unul dintre caietele sale de schițe drept o „gamă neagră”.
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din Si minor sunt:
+* Tonică - Si minor
+* Supertonică - Do♯ diminuat
+* Mediantă - Re major
+* Subdominantă - Mi minor
+* Dominantă - Fa♯ major
+* Submediantă - Sol major
+* Subtonică - La major
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]

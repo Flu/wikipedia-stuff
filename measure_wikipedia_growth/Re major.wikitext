@@ -1,0 +1,38 @@
+{{Infocaseta Gamă muzicală
+|nume=Re major<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key d \major s16 \clef F \key d \major s^"" }</score>
+|tip=Gamă majoră
+|note=Re, Mi, Fa♯, Sol, La, Si, Do♯
+|diezi=2
+|gamă_relativă=[[Si minor]]
+|gamă_paralelă=[[Re minor]]
+|gamă_dominantă=[[La major]]
+|gamă_subdominantă=[[Sol major]]
+}}
+
+'''Re major''' este o gamă majoră bazată pe Re, compusă din Re, Mi, Fa♯, Sol, La, Si și Do♯.<ref name=":0">{{Cite web |title=D Major Scale |url=https://pulse.berklee.edu/scales/d-major-scale.html |access-date=2025-06-01 |website=Berklee Pulse}}</ref> Armura sa are 2 diezi.<ref name=":0" /> Gama sa majoră relativă este [[Si minor]] și gama sa majoră paralelă este [[Re minor]].
+
+Gama naturală Re major este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative b { \key d \major \omit Score.TimeSignature
+  d^"Gama naturală Re major" e fis g a b cis d cis b a g fis e d2 \clef F \key d \major }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din Re major sunt:
+* Tonică - Re major
+* Supertonică - Mi minor
+* Mediantă - Fa♯ minor
+* Subdominantă - Sol major
+* Dominantă - La major
+* Submediantă - Si minor
+* Subtonică - Do♯ diminuat
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]

@@ -1,0 +1,37 @@
+{{Infocaseta Gamă muzicală
+|nume=La minor<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key a \minor s2 \clef F \key a \minor s }</score>
+|tip=Gamă minoră
+|note=La, Si, Do, Re, Mi, Fa, și Sol
+|gamă_relativă=[[Do major]]
+|gamă_paralelă=[[La major]]
+|gamă_dominantă=[[Mi minor]]
+|gamă_subdominantă=[[Re minor]]
+}}
+
+'''La minor''' este o gamă minoră bazată pe La, compusă din La, Si, Do, Re, Mi, Fa, și Sol.<ref name=":0">{{Cite web |title=A Minor Scale |url=https://pulse.berklee.edu/scales/a-minor-scale.html |access-date=2025-05-19 |website=Berklee Pulse}}</ref> Armura nu are nici bemoli nici diezi.<ref name=":0" /> Gama sa minoră relativă este [[Do major]] și gama sa minoră paralelă este [[La major]].
+
+Gama naturală La minor este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative a { \key a \minor \omit Score.TimeSignature
+  a'^"Gama naturală La minor" b c d e f g a g f e d c b a2 \clef F \key a \minor }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din La minor sunt:
+* Tonică - La minor
+* Supertonică - Si diminuat
+* Mediantă - Do major
+* Subdominantă - Re minor
+* Dominantă - Mi minor
+* Submediantă - Fa major
+* Subtonică - Sol major
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]

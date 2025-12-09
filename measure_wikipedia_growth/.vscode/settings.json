@@ -1,0 +1,24 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "bronto.ewi.utwente.nl",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Db",
+            "database": "dab_di2425-2b_231",
+            "username": "dab_di2425-2b_231",
+            "password": "Qs1bZh7h8+2izYaV"
+        },
+        {
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Local",
+            "database": "eMagiz-5",
+            "username": "postgres",
+            "password": "test"
+        }
+    ]
+}

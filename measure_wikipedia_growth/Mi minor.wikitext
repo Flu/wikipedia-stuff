@@ -1,0 +1,40 @@
+{{Infocaseta Gamă muzicală
+|nume=Mi minor<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key e \minor s16 \clef F \key e \minor s^"" }</score>
+|tip=Gamă minoră
+|note=Mi, Fa♯, Sol, La, Si, Do, Re
+|diezi=1
+|gamă_relativă=[[Sol major]]
+|gamă_paralelă=[[Mi major]]
+|gamă_dominantă=[[Si minor]]
+|gamă_subdominantă=[[La minor]]
+}}
+
+'''Mi minor''' este o gamă minoră bazată pe Mi, compusă din Mi, Fa♯, Sol, La, Si, Do și Re.<ref name=":0">{{Cite web |title=E Minor Scale |url=https://pulse.berklee.edu/scales/e-minor-scale.html |access-date=2025-06-01 |website=Berklee Pulse}}</ref> Armura sa are un diez, pe Fa. Gama sa minoră relativă este [[Sol major]] și gama sa majoră paralelă este [[Mi major]].
+
+Gama naturală Mi minor este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative f' { \key e \minor \omit Score.TimeSignature
+  e^"Gama naturală Mi minor" fis g a b c d e d c b a g fis e2 \clef F \key e \minor }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+O mare parte a repertoriului de chitară clasică este în Mi minor, aceasta fiind o tonalitate foarte naturală pentru instrument. În acordajul standard (Mi La Re Sol Si Mi), patru dintre cele șase corzi deschise (neacordate) ale instrumentului fac parte din acordul tonic. Gama Mi minor este, de asemenea, populară în muzica heavy metal,<ref name="heavymetal">{{Cite web |title=Harmonic structures in 21st-century metal music |url=https://pure.hud.ac.uk/ws/portalfiles/portal/58172029/Boddington_Jordan_Herbst_Harmonic_structures.pdf |access-date=2025-06-01}}</ref> deoarece tonica sa este cea mai joasă notă pe o chitară acordată standard.
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din Mi minor sunt:
+* Tonică - Mi minor
+* Supertonică - Fa♯ diminuat
+* Mediantă - Sol major
+* Subdominantă - La minor
+* Dominantă - Si minor
+* Submediantă - Do major
+* Subtonică - Re major
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]

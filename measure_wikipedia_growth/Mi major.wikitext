@@ -1,0 +1,41 @@
+{{Infocaseta Gamă muzicală
+|nume=Mi major<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key e \major s16 \clef F \key e \major s^"" }</score>
+|tip=Gamă majoră
+|note=Mi, Fa♯, Sol♯, La, Si, Do♯, Re♯
+|diezi=4
+|gamă_relativă=[[Do diez minor]]
+|gamă_paralelă=[[Mi minor]]
+|gamă_dominantă=[[Si major]]
+|gamă_subdominantă=[[La major]]
+}}
+
+'''Mi major''' este o gamă majoră bazată pe Mi, compusă din Mi, Fa♯, Sol♯, La, Si, Do♯, Re♯.<ref name=":0">{{Cite web |title=E Major Scale |url=https://pulse.berklee.edu/scales/e-major-scale.html |access-date=2025-06-01 |website=Berklee Pulse}}</ref> Armura sa are 4 diezi. Gama sa majoră relativă este [[Do diez minor]] și gama sa majoră paralelă este [[Mi minor]]. Echivalentul său enarmonic, [[Fa bemol major]], are șase bemoli și un Si♭♭, ceea ce face acea tonalitate să fie mai puțin comodă de utilizat.<ref name=":0" />
+
+Gama naturală Mi major este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative f' { \key e \major \omit Score.TimeSignature
+  e^"Gama naturală Mi major" fis gis a b cis dis e dis cis b a gis fis e2 \clef F \key e \major }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din Mi major sunt:
+* Tonică - Mi major
+* Supertonică - Fa♯ minor
+* Mediantă - Sol♯ minor
+* Subdominantă - La major
+* Dominantă - Si major
+* Submediantă - Do♯ minor
+* Subtonică - Re♯ diminuat
+
+== Compoziții ==
+În secolul al XIX-lea, simfoniile în această tonalitate erau rare, ''Simfonia nr. 7'' a lui [[Anton Bruckner]] fiind unul dintre foarte puținele exemple. Pentru Bruckner, „tonalitatea lui Mi major este frecvent asociată cu muzica de [[contemplație]]”.<ref>Philip Barford, ''Bruckner Symphonies'' Seattle: University of Washington Press (1978): 52</ref>
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]

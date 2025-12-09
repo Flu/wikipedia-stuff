@@ -1,0 +1,47 @@
+{{Infocaseta Gamă muzicală
+|nume=La major<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key a \major s16 \clef F \key a \major s^"" }</score>
+|tip=Gamă majoră
+|note=La, Si, Do♯, Re, Mi, Fa♯, și Sol♯
+|diezi=3
+|gamă_relativă=[[Fa diez minor]]
+|gamă_paralelă=[[La minor]]
+|gamă_dominantă=[[Mi major]]
+|gamă_subdominantă=[[Re major]]
+}}
+
+'''La major''' este o gamă majoră bazată pe La, compusă din La, Si, Do♯, Re, Mi, Fa♯, și Sol♯.<ref name=":0">{{Cite web |title=A Major Scale |url=https://pulse.berklee.edu/scales/a-major-scale.html |access-date=2025-05-19 |website=Berklee Pulse}}</ref> Armura sa are 3 diezi.<ref name=":0" /> Gama sa majoră relativă este [[Fa diez minor]] și gama sa majoră paralelă este [[La minor]].
+
+Gama naturală La major este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative a { \key a \major \omit Score.TimeSignature
+  a'^"Gama naturală La major"  b cis d e fis gis a gis fis e d cis b a2 \clef F \key a \major }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din La major sunt:
+* Tonică - La major
+* Supertonică - Si minor
+* Mediantă - Do♯ minor
+* Subdominantă - Re major
+* Dominantă - Mi major
+* Submediantă - Fa♯ minor
+* Subtonică - Sol♯ diminuat
+
+== Compoziții ==
+Deși nu sunt la fel de rare în literatura simfonică precum tonalitățile mai ascuțite (cele care conțin mai mult de trei diezi), simfoniile în La major sunt mai puțin frecvente decât în tonalitățile cu mai puțini diezi, precum [[Re major]] sau [[Sol major]]. ''Simfonia nr. 7'' de [[Beethoven]], ''Simfonia nr. 6'' de [[Bruckner]] și ''Simfonia nr. 4'' de [[Mendelssohn]] alcătuiesc o listă aproape completă de simfonii în această tonalitate din epoca romantică. ''Concertul pentru clarinet'' și ''Cvintetul pentru clarinet'' ale lui [[Mozart]] sunt ambele în [[La major]], alături de ''Concertul pentru pian nr. 23''. În general, Mozart era mai predispus să folosească clarinete în La major decât în orice altă tonalitate în afară de [[Mi bemol major]].<ref>{{cite journal|author=Mark Anson-Cartwright |title=Chromatic Features of E{{music|flat}}-Major Works of the Classical Period|journal=[[Music Theory Spectrum]]|volume=22|issue= 2 |year=2000|page= 178|jstor=745959}}</ref> în plus, partea culminantă a ''Concertului pentru vioară'' al lui [[Ceaikovski]] este, de asemenea, în La major.
+
+Tonul La apare frecvent în muzica de cameră și în alte muzici pentru coarde, care favorizează tonurile ascuțite. ''Cvintetul de păstrăvi'' al lui [[Franz Schubert]] și ''Cvintetul cu pian nr. 2'' al lui [[Antonín Dvořák]] sunt ambele în La major. [[Johannes Brahms]], [[César Franck]] și [[Gabriel Fauré]] au scris sonate pentru vioară în La major. În legătură cu ''Sonata Kreutzer'' de Beethoven, [[Peter Cropper]] a spus că La major „este cea mai plină tonalitate sonoră pentru vioară”.<ref>Peter Cropper, "Beethoven's Violin Sonata in A major, Op.47 'Kreutzer': First Movement", ''[[The Strad]]'', March 2009, p. 64</ref>
+
+Potrivit lui [[Christian Friedrich Daniel Schubart]], La major este o tonalitate potrivită pentru „declarații de dragoste inocentă, ... speranța de a-și revedea iubitul la despărțire; veselia tinerească și încrederea în Dumnezeu”.<ref>[[Rita Steblin]] (1996) ''A History of Key Characteristics in the Eighteenth and Early Nineteenth Centuries'', University of Rochester Press, p. 123, {{ISBN|0835714187}}.</ref>
+
+Pentru lucrările orchestrale în La major, [[timpane]]le sunt de obicei reglate pe La și Mi la o cincime distanță, mai degrabă decât la o pătrime distanță, ca pentru majoritatea celorlalte tonalități. [[Hector Berlioz]] s-a plâns de obiceiul din vremea sa în care timpanele acordate la La și Mi la o cincime distanță erau notate la Do și Sol la o pătrime distanță, obicei care a supraviețuit până târziu în muzica lui [[Franz Berwald]].
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]

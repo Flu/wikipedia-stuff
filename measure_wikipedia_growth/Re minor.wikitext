@@ -1,0 +1,45 @@
+{{Infocaseta Gamă muzicală
+|nume=Re minor<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key d \minor s16 \clef F \key d \minor s^"" }</score>
+|tip=Gamă minoră
+|bemoli=1
+|note=Re, Mi, Fa, Sol, La, Si♭, Do
+|gamă_relativă=[[Fa major]]
+|gamă_paralelă=[[Re major]]
+|gamă_dominantă=[[La minor]]
+|gamă_subdominantă=[[Sol minor]]
+}}
+
+'''Re minor''' este o gamă minoră bazată pe Re, compusă din Re, Mi, Fa, Sol, La, Si♭ și Do.<ref name=":0">{{Cite web |title=D Minor Scale |url=https://pulse.berklee.edu/scales/d-minor-scale.html |access-date=2025-06-01 |website=Berklee Pulse}}</ref> Armura sa are 1 bemol.<ref name=":0" /> Gama sa minoră relativă este [[Fa major]] și gama sa minoră paralelă este [[Re major]].
+
+Gama naturală Re minor este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative b { \key d \minor \omit Score.TimeSignature
+  d^"Gama naturală Re minor" e f g a bes c d c bes a g f e d2 \clef F \key d \minor }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din La minor sunt:
+* Tonică - Re minor
+* Supertonică - Mi diminuat
+* Mediantă - Fa major
+* Subdominantă - Sol minor
+* Dominantă - La minor
+* Submediantă - Si♭ major
+* Subtonică - Do major
+
+== Compoziții ==
+Din cele 555 de sonate pentru claviatură ale lui [[Domenico Scarlatti]],<ref>{{Citat web|url=https://www.britannica.com/biography/Domenico-Scarlatti/Sonatas|titlu=Domenico Scarlatti - Keyboard, Baroque, Sonatas {{!}} Britannica|publisher=www.britannica.com|accessdate=2025-06-01|limbă=en}}</ref> 151 sunt în tonalități minore, iar pentru 32 de sonate, Re minor este cea mai des aleasă tonalitate minoră.
+
+''Arta fugii'' de [[Johann Sebastian Bach]] este în Re minor.<ref>{{Citat web|url=http://theconversation.com/decoding-the-music-masterpieces-bachs-the-art-of-fugue-73522|nume=Herscovitch|prenume=Daniel|titlu=Decoding the music masterpieces: Bach’s The Art of Fugue|publisher=The Conversation|date=2017-03-24|accessdate=2025-06-01|limbă=en-US}}</ref>
+
+Singura simfonie în cheie minoră a lui [[Michael Haydn]], No. 29, este în Re minor.<ref>{{Citation|last=Sherman|first=Charles H.|title=Johann Michael Haydn (1737-1806), a chronological thematic catalogue of his works|date=1993|series=Thematic catalogues|publisher=Pendragon Press|isbn=978-0-918728-56-2|access-date=2025-06-01|last2=Thomas|first2=T. Donley}}</ref>
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]

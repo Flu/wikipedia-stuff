@@ -1,0 +1,39 @@
+{{Infocaseta Gamă muzicală
+|nume=Si major<br><score>{ \magnifyStaff #3/2 \omit Score.TimeSignature \key b \major s16 \clef F \key b \major s^"" }</score>
+|tip=Gamă majoră
+|note=Si, Do♯, Re♯, Mi, Fa♯, Sol♯, La♯
+|diezi=5
+|gamă_relativă=[[Sol diez minor]]
+|gamă_paralelă=[[Si minor]]
+|gamă_dominantă=[[Fa diez major]]
+|gamă_subdominantă=[[Mi major]]
+|gamă_enarmonică=[[Do bemol major]]
+}}
+
+'''Si major''' este o gamă majoră bazată pe Si, compusă din Si, Do♯, Re♯, Mi, Fa♯, Sol♯ și La♯.<ref name=":0">{{Cite web |title=B Major Scale |url=https://pulse.berklee.edu/scales/b-major-scale.html |access-date=2025-06-01 |website=Berklee Pulse}}</ref> Armura sa are 5 diezi. Gama sa majoră relativă este [[Sol diez minor]] și gama sa majoră paralelă este [[Si minor]], iar echivalentul său enarmonic este [[Do bemol major]].
+
+Gama naturală Si major este:
+{{block indent|<score sound raw>
+\header { tagline = ##f }
+scale = \relative b { \key b \major \omit Score.TimeSignature
+  b^"Gama naturală Si major" cis dis e fis gis ais b ais gis fis e dis cis b2 \clef F \key b \major }
+\score { { << \cadenzaOn \scale \context NoteNames \scale >> } \layout { } \midi { } }
+</score>}}
+
+== Acorduri de grad de scară ==
+Acordurile gradului de gamă din Mi major sunt:
+* Tonică - Si major
+* Supertonică - Do♯ minor
+* Mediantă - Re♯ minor
+* Subdominantă - Mi major
+* Dominantă - Fa♯ minor
+* Submediantă - Sol♯ minor
+* Subtonică - La♯ diminuat
+
+== Note ==
+<references/>
+
+{{Control de autoritate}}
+{{Analiză muzicală}}
+
+[[Categorie:Game muzicale]]
